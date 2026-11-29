@@ -59,6 +59,11 @@ pub const APP_NAME: &str = "جدول";
 pub const REPO_URL: &str = "https://github.com/nasserfq/jadwal";
 #[cfg(not(target_arch = "wasm32"))]
 mod ai_connect_ui;
+#[cfg(not(target_arch = "wasm32"))]
+use gridcraft_agent as agent;
+mod agent_host;
+mod agent_markdown;
+mod agent_ui;
 pub mod mirror;
 pub mod objects;
 pub mod outline;
@@ -264,6 +269,8 @@ pub struct SheetApp {
     /// without reaching input handling, so the hook must offer the same step again.
     pub(crate) synthetic_injected_at_pass: Option<u64>,
     pub control_rx: Option<std::sync::mpsc::Receiver<ControlRequest>>,
+    /// وكيل, the AI Agent pane (`agent_ui`).
+    pub(crate) agent: agent_ui::Runtime,
     pub grid: grid::GridState,
     pub perf: Perf,
     pub fonts_ready: bool,
