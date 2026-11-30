@@ -41,6 +41,10 @@ gridcraft-xlsx = { workspace = true, features = ["test-support"] }
 craft-update = { workspace = true }
 # Automate › Connect to AI Apps writes the AI apps' MCP settings (no UI code; crates/ai-connect).
 ai-connect = { path = "../ai-connect" }
+# وكيل, the AI agent pane: the AI services and the agent loop (crates/agent), and the MCP server's
+# tools, which it runs in this window (agent_host.rs).
+gridcraft-agent = { workspace = true }
+gridcraft-mcp = { workspace = true }
 # The desktop's preferred language for the first-run interface language.
 sys-locale = { workspace = true }
 craft-window = { workspace = true }

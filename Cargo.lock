@@ -2047,6 +2047,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "gridcraft-agent"
+version = "0.16.0"
+dependencies = [
+ "base64 0.22.1",
+ "security-framework",
+ "serde",
+ "serde_json",
+ "thiserror 2.0.21",
+ "ureq",
+]
+
+[[package]]
 name = "gridcraft-calc"
 version = "0.16.0"
 dependencies = [
@@ -2193,8 +2205,10 @@ dependencies = [
  "egui_extras",
  "egui_kittest",
  "epaint_default_fonts",
+ "gridcraft-agent",
  "gridcraft-chart",
  "gridcraft-engine",
+ "gridcraft-mcp",
  "gridcraft-xlsx",
  "image",
  "log",

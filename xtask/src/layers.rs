@@ -28,6 +28,8 @@ impl Class {
 pub const TABLE: &[(&str, Class)] = &[
     ("core", Class::Layer(0)),
     ("ai-connect", Class::Layer(0)),
+    // وكيل's AI services and agent loop: no workspace crates, no UI.
+    ("agent", Class::Layer(0)),
     ("numfmt", Class::Layer(0)),
     ("pdf", Class::Layer(0)),
     ("formula", Class::Layer(1)),
@@ -50,7 +52,8 @@ pub const TABLE: &[(&str, Class)] = &[
 
 /// Explicit orderings *within* a layer (earlier may be used by later). Each chain is separate:
 /// `calc` and `xlsx` both build on `model` but not on each other.
-pub const INTRA_LAYER_ORDER: &[&[&str]] = &[&["core", "numfmt"], &["formula", "functions"], &["model", "calc"], &["model", "xlsx"]];
+pub const INTRA_LAYER_ORDER: &[&[&str]] =
+    &[&["core", "numfmt"], &["formula", "functions"], &["model", "calc"], &["model", "xlsx"], &["mcp", "ui-egui"]];
 
 fn intra_layer_allowed(from: &str, to: &str) -> bool {
     let (from, to) = (short_name(from), short_name(to));
@@ -253,7 +256,9 @@ mod tests {
     fn sideways_dependency_flagged() {
         let v = check(&[c("gridcraft-xlsx", &[("gridcraft-calc", Normal, true)])]);
         assert!(v.iter().any(|x| matches!(x, Violation::Upward { from: 2, to: 2, .. })), "{v:?}");
-        let v = check(&[c("gridcraft-ui-egui", &[("gridcraft-mcp", Normal, true)])]);
+        // The AI Agent pane runs the MCP server's tools in the window, so the UI may use `mcp`, never the other way.
+        assert!(check(&[c("gridcraft-ui-egui", &[("gridcraft-mcp", Normal, true)])]).is_empty());
+        let v = check(&[c("gridcraft-mcp", &[("gridcraft-ui-egui", Normal, true)])]);
         assert!(matches!(v[..], [Violation::Upward { from: 6, to: 6, .. }]));
     }
 

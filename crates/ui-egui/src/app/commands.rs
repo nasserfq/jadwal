@@ -165,6 +165,15 @@ impl SheetApp {
             },
             #[cfg(target_arch = "wasm32")]
             "app.connectAi" | "help.connectAi" => Err("connecting AI apps needs the desktop app".into()),
+            // وكيل, the AI Agent pane: `{"value": bool}` shows or hides it (a toggle without it);
+            // `{"ask": "…"}` sends a request as if typed in it.
+            "ui.agentPane" => match p.get("ask").and_then(Json::as_str) {
+                Some(text) => crate::agent_ui::ask(self, text).map(|()| Json::Null),
+                None => {
+                    crate::agent_ui::toggle(self, p.get("value").and_then(Json::as_bool));
+                    Ok(json!({"open": self.agent.open}))
+                }
+            },
             "ui.printSettings" => printing::settings(&mut self.printing, p, self.services.printers.as_ref()),
             "ui.printSubmit" => self.submit_print(p.clone()),
             "ui.ribbonTab" => {

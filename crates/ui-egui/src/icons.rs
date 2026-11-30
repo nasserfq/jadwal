@@ -101,6 +101,8 @@ pub enum Icon {
     Shapes,
     Link,
     Comment,
+    /// وكيل, the AI Agent: a large four-point sparkle with a small one (drawn here, original).
+    Agent,
     Note,
     TextBox,
     Symbol,
@@ -623,6 +625,19 @@ fn paint_with(p: &Painter, rect: Rect, icon: Icon, c: Color32, pal: &Palette) {
             g.rect(2.0, 8.0, 6.0, 4.0, None, Some(c));
             g.rect(8.0, 4.0, 6.0, 4.0, None, Some(c));
         }
+        Icon::Agent => {
+            // Each point of a sparkle is a thin triangle from the centre, so every piece is convex.
+            let star = |cx: f32, cy: f32, r: f32, fill: Color32| {
+                let w = r * 0.28;
+                for (dx, dy) in [(0.0, -1.0), (1.0, 0.0), (0.0, 1.0), (-1.0, 0.0)] {
+                    let (px, py) = (-dy, dx);
+                    g.poly(&[(cx + px * w, cy + py * w), (cx + dx * r, cy + dy * r), (cx - px * w, cy - py * w)], fill);
+                }
+                g.poly(&[(cx, cy - w), (cx + w, cy), (cx, cy + w), (cx - w, cy)], fill);
+            };
+            star(6.5, 9.0, 5.5, c);
+            star(12.5, 4.0, 2.8, green);
+        }
         Icon::Comment | Icon::Note => {
             g.poly(&[(2.0, 3.0), (14.0, 3.0), (14.0, 11.0), (2.0, 11.0)], if icon == Icon::Note { pal.wash(Cat::Amber) } else { paper });
             g.line(&[(2.0, 3.0), (14.0, 3.0), (14.0, 11.0), (7.0, 11.0), (4.0, 14.0), (4.0, 11.0), (2.0, 11.0), (2.0, 3.0)], c, 1.1);
@@ -929,6 +944,7 @@ pub const LIBRARY: &[(&str, Icon)] = &[
     ("filter", Icon::Filter),
     ("lock", Icon::Lock),
     ("comment", Icon::Comment),
+    ("agent", Icon::Agent),
     ("note", Icon::Note),
     ("picture", Icon::Picture),
     ("book", Icon::Book),

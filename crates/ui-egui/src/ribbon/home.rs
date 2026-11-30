@@ -571,6 +571,12 @@ pub(super) fn home(app: &mut SheetApp, ui: &mut Ui) {
             ],
         );
     });
+    // وكيل, the AI Agent pane (agent_ui.rs).
+    sep(ui);
+    let agent = big_button(ui, Icon::Agent, crate::agent_ui::title(), crate::agent_ui::title(), false);
+    if agent.clicked() {
+        crate::agent_ui::toggle(app, None);
+    }
 }
 
 fn font_combo(app: &mut SheetApp, ui: &mut Ui, st: &Style) {
