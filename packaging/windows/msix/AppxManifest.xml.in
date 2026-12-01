@@ -11,13 +11,13 @@
   IgnorableNamespaces="uap uap3 rescap">
 
   <Identity
-    Name="NasserAlqahtani.2255423B0420"
+    Name="NasserAlqahtani.555416BC440C3"
     Publisher="CN=AF2BB125-FF7A-4337-932D-42917A905572"
     Version="@VERSION@"
     ProcessorArchitecture="x64" />
 
   <Properties>
-    <DisplayName>جدول بيانات</DisplayName>
+    <DisplayName>جدولي</DisplayName>
     <PublisherDisplayName>Nasser Alqahtani</PublisherDisplayName>
     <Logo>Assets\StoreLogo.png</Logo>
     <Description>جدول بيانات عربي</Description>
@@ -35,7 +35,7 @@
   <Applications>
     <Application Id="Jadwal" Executable="Jadwal.exe" EntryPoint="Windows.FullTrustApplication">
       <uap:VisualElements
-        DisplayName="جدول بيانات"
+        DisplayName="جدولي"
         Description="جدول بيانات عربي"
         BackgroundColor="transparent"
         Square150x150Logo="Assets\Square150x150Logo.png"
