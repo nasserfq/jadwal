@@ -6,6 +6,13 @@ on:
   push:
     branches: [release]
   workflow_dispatch:
+    inputs:
+      store_only:
+        # Builds only the Microsoft Store package (Windows) and publishes no GitHub release, so
+        # installed copies are not offered an update. For a new Store submission with no app change.
+        description: Store package only (no GitHub release)
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -15,13 +22,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - os: macos-15
-            name: macos
-          - os: windows-latest
-            name: windows-x64
-          - os: ubuntu-22.04
-            name: linux-x64
+        include: ${{ fromJSON(inputs.store_only && '[{"os":"windows-latest","name":"windows-x64"}]' || '[{"os":"macos-15","name":"macos"},{"os":"windows-latest","name":"windows-x64"},{"os":"ubuntu-22.04","name":"linux-x64"}]') }}
     runs-on: ${{ matrix.os }}
     env:
       # Release n is version 1.<n>.0: the app's own version, the tag and the download names, which
@@ -108,6 +109,7 @@ jobs:
 
   publish:
     needs: build
+    if: ${{ !inputs.store_only }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
