@@ -108,7 +108,7 @@ fn load_prefs(app: &mut SheetApp) {
     if !prefs_enabled() {
         return;
     }
-    // First run (or a ui.json without a usable language): جدول starts in Arabic; English and the
+    // First run (or a ui.json without a usable language): جدولي starts in Arabic; English and the
     // other languages stay one click away in the View tab.
     app.ui.language = gridcraft_ui_egui::i18n::Language::Ar;
     // ...and its light or dark appearance (#239), until a theme is chosen and saved in ui.json.
@@ -306,7 +306,7 @@ fn main() -> eframe::Result<()> {
     if let Some(logger) = logger {
         match log_dir().filter(|_| prefs_enabled()) {
             Some(dir) => match logger.attach_dir(&dir) {
-                Ok(path) => log::info!("جدول {}, log file {}", gridcraft_ui_egui::APP_VERSION, path.display()),
+                Ok(path) => log::info!("جدولي {}, log file {}", gridcraft_ui_egui::APP_VERSION, path.display()),
                 // Standard error only by now (`attach_dir` gave up on the file); unlike `eprintln!`, never panics.
                 Err(e) => log::warn!("no log file: {e}"),
             },

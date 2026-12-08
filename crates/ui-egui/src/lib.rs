@@ -6,14 +6,20 @@
 #![deny(clippy::unwrap_used, clippy::expect_used, clippy::panic, clippy::unimplemented, clippy::todo, clippy::unreachable)]
 #![forbid(unsafe_code)]
 
-/// جدول as its updater knows it, with its 128 px icon and accent colour: the update prompt shows
+/// جدولي as its updater knows it, with its 128 px icon and accent colour: the update prompt shows
 /// both, and an AppImage's menu entry gets the icon. Releases are `v1.<n>.0` on nasserfq/jadwal
 /// with `jadwal-<version>-<os>-<arch>` downloads; the Mac bundle is ai.storyteller.jadwal.
+///
+/// The app was first released as جدول, and its Mac bundle keeps that file name (`جدول.app`):
+/// copies already installed look for `جدول.app` in the new disk image when they update. Finder,
+/// the Dock and Launchpad still show جدولي, from the bundle's localized display name
+/// (`packaging/macos/package.sh`).
 #[cfg(not(target_arch = "wasm32"))]
 pub const UPDATE_APP: craft_update::app::App = craft_update::app::App {
     icon_png: Some(include_bytes!("../../../assets/app-icon/hicolor/128x128/apps/ai.storyteller.gridcraft.png")),
     accent: Some([0x1f, 0x9d, 0x55]),
     developer: "ناصر القحطاني",
+    mac_bundle: Some("جدول"),
     ..craft_update::app::App::new("jadwal", APP_NAME, "Arabic spreadsheet", "nasserfq/jadwal")
 };
 
@@ -54,8 +60,8 @@ pub mod macro_editor;
 pub mod macro_ui;
 
 /// The app's name, shown in its windows, About and messages.
-pub const APP_NAME: &str = "جدول";
-/// Where جدول lives: its source, releases and updates.
+pub const APP_NAME: &str = "جدولي";
+/// Where جدولي lives: its source, releases and updates.
 pub const REPO_URL: &str = "https://github.com/nasserfq/jadwal";
 #[cfg(not(target_arch = "wasm32"))]
 mod ai_connect_ui;

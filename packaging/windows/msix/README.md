@@ -1,4 +1,4 @@
-# جدول in the Microsoft Store
+# جدولي in the Microsoft Store
 
 `make-msix.ps1` turns the files of the Windows download into
 `jadwal-<version>-windows-x64-store.msix`. The release workflow builds it on every push to
@@ -13,7 +13,7 @@ alone and keeps the microsoft-store artifact.
 The package identity in `AppxManifest.xml.in` is the one Partner Center reserved for
 جدولي (Product management › Product identity): `NasserAlqahtani.555416BC440C3`, package family
 `NasserAlqahtani.555416BC440C3_ym9p9sjh488ty`. The package's display name must be a name reserved for
-that product, so it is جدولي (جدول alone was taken). The app keeps calling itself جدول inside. The Store signs the package when it is
+that product: جدولي (جدول alone was taken), which is also the name the app uses everywhere. The Store signs the package when it is
 uploaded.
 
 ## What changes in a Store copy

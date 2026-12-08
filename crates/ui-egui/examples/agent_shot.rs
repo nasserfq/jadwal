@@ -1,4 +1,4 @@
-//! Drives the whole جدول window offscreen (wgpu, no window) from a script, as a person would:
+//! Drives the whole جدولي window offscreen (wgpu, no window) from a script, as a person would:
 //! clicks, typing and keys, plus control-channel requests and screenshots. Made for testing the
 //! AI Agent pane (وكيل) end to end.
 //!

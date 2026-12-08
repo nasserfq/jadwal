@@ -1,4 +1,4 @@
-//! Automate › Connect to AI Apps («ربط مع الذكاء الاصطناعي»): connects جدول's MCP server
+//! Automate › Connect to AI Apps («ربط مع الذكاء الاصطناعي»): connects جدولي's MCP server
 //! (`jadwal-cli mcp`, shipped beside the app) to the AI apps on this computer with one button
 //! each, by writing their own settings (the `ai-connect` crate). Other MCP apps get the settings
 //! to paste. Desktop only: the web build has no MCP server and no settings files.

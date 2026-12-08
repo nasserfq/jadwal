@@ -1,4 +1,4 @@
-//! The right-to-left interface for جدول: every frame is laid out as usual, then drawn mirrored
+//! The right-to-left interface for جدولي: every frame is laid out as usual, then drawn mirrored
 //! (ribbon, menus, panes, dialogs, sheet tabs and the status bar read from the right), with
 //! pointer input mirrored back so clicks land where they are drawn. Text, pictures and icons'
 //! textures are not flipped. The sheet area ([`keep`]) is moved as a block instead of being

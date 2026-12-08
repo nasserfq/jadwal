@@ -1,6 +1,6 @@
 name: Release
 
-# A push to `release` builds جدول for macOS, Windows and Linux and publishes the downloads as a
+# A push to `release` builds جدولي for macOS, Windows and Linux and publishes the downloads as a
 # GitHub release, which installed copies offer as an update (update and restart).
 on:
   push:
@@ -124,16 +124,16 @@ jobs:
       - uses: softprops/action-gh-release@v2
         with:
           tag_name: v1.${{ github.run_number }}.0
-          name: جدول ${{ github.run_number }}
+          name: جدولي ${{ github.run_number }}
           target_commitish: ${{ github.sha }}
           files: dist/*
           body: |
-            جدول: برنامج جداول بيانات عربي من اليمين إلى اليسار، مبني على GridCraft من فريق ArtCraft.
+            جدولي: برنامج جداول بيانات عربي من اليمين إلى اليسار، مبني على GridCraft من فريق ArtCraft.
 
             - macOS (Apple Silicon and Intel, macOS 11 or later): the `.dmg`. Signed and notarized by Apple.
             - Windows: the `windows-x64-portable.zip`, unzip and run `Jadwal.exe`.
             - Linux: the `linux-x86_64.tar.gz`, extract and run `jadwal`.
 
-            جدول يحدّث نفسه: عند توفر إصدار جديد تظهر رسالة «تحديث وإعادة تشغيل».
+            جدولي يحدّث نفسه: عند توفر إصدار جديد تظهر رسالة «تحديث وإعادة تشغيل».
 
-            جاهز للذكاء الاصطناعي: يأتي مع خادم MCP (`jadwal-cli mcp`) ليتحكم Claude وغيره من تطبيقات الذكاء الاصطناعي بجدول. للربط اضغط «ربط مع الذكاء الاصطناعي» في تبويب «أتمتة» داخل جدول، أو افتح ملف `jadwal-claude-extension-macos.mcpb` على Mac ليضيفه Claude بنقرة.
+            جاهز للذكاء الاصطناعي: يأتي مع خادم MCP (`jadwal-cli mcp`) ليتحكم Claude وغيره من تطبيقات الذكاء الاصطناعي بجدولي. للربط اضغط «ربط مع الذكاء الاصطناعي» في تبويب «أتمتة» داخل جدول، أو افتح ملف `jadwal-claude-extension-macos.mcpb` على Mac ليضيفه Claude بنقرة.

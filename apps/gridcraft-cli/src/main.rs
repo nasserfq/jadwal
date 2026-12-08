@@ -171,7 +171,7 @@ fn open(path: &str) -> Result<Session, String> {
     Ok(s)
 }
 
-/// A session as جدول starts one: new workbooks and sheets are right to left.
+/// A session as جدولي starts one: new workbooks and sheets are right to left.
 fn session() -> Session {
     let mut s = Session::new();
     s.prefs.default_right_to_left = true;

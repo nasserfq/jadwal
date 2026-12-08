@@ -1,4 +1,4 @@
-//! Arabic translations for the interface strings in `i18n.rs`, written for جدول. Labels follow the
+//! Arabic translations for the interface strings in `i18n.rs`, written for جدولي. Labels follow the
 //! spreadsheet wording Arabic users know; anything absent falls back to English.
 
 /// Returns the Arabic translation for `text`, or `None` so callers fall back to English.
@@ -48,8 +48,8 @@ pub(super) fn translate(text: &str) -> Option<&'static str> {
         "A Date Occurring…" => "تاريخ يقع في…",
         "A to Z" => "من أ إلى ي",
         "About" => "حول",
-        "About\nGridCraft" => "حول\nجدول",
-        "About GridCraft" => "حول جدول",
+        "About\nGridCraft" => "حول\nجدولي",
+        "About GridCraft" => "حول جدولي",
         "Above Average" => "أعلى من المتوسط",
         "Accent1" => "تمييز 1",
         "Accent2" => "تمييز 2",
@@ -517,7 +517,7 @@ pub(super) fn translate(text: &str) -> Option<&'static str> {
         "Horizontal (Category) Axis Labels:" => "تسميات المحور الأفقي (الفئات):",
         "Horizontal axis title:" => "عنوان المحور الأفقي:",
         "Household Budget" => "ميزانية المنزل",
-        "How agents drive GridCraft (MCP / control channel)" => "كيف يتحكم الوكلاء في جدول (MCP / قناة التحكم)",
+        "How agents drive GridCraft (MCP / control channel)" => "كيف يتحكم الوكلاء في جدولي (MCP / قناة التحكم)",
         "Hypothesized Mean Difference:" => "فرق المتوسط المفترض:",
         "Icon Sets" => "مجموعات الأيقونات",
         "Icons" => "الأيقونات",
@@ -1045,7 +1045,7 @@ pub(super) fn translate(text: &str) -> Option<&'static str> {
         "Table (⌘T)" => "جدول (⌘T)",
         "Table Design" => "تصميم الجدول",
         "Table Styles" => "أنماط الجدول",
-        "Tabular" => "جدولي",
+        "Tabular" => "نموذج جدولي",
         "Tab|Insert" => "إدراج",
         "Text" => "نص",
         "Text\nBox" => "مربع\nنص",
@@ -1218,9 +1218,9 @@ pub(super) fn translate(text: &str) -> Option<&'static str> {
         "— VBA project (preserved, not run)" => "— مشروع VBA (محفوظ، لا يُشغَّل)",
         "— {steps} steps" => "— {steps} خطوات",
         "€ Euro" => "€ يورو",
-        "GridCraft" => "جدول",
+        "GridCraft" => "جدولي",
         "An Arabic, right-to-left spreadsheet by Nasser Alqahtani, built on GridCraft, the open-source spreadsheet by the ArtCraft team." => {
-            "جدول برنامج جداول بيانات عربي من اليمين إلى اليسار، صنعه ناصر القحطاني على أساس GridCraft، برنامج الجداول مفتوح المصدر من فريق ArtCraft."
+            "جدولي برنامج جداول بيانات عربي من اليمين إلى اليسار، صنعه ناصر القحطاني على أساس GridCraft، برنامج الجداول مفتوح المصدر من فريق ArtCraft."
         }
         "Advanced" => "خيارات متقدمة",
         "Advanced Filter" => "تصفية متقدمة",
@@ -1229,15 +1229,15 @@ pub(super) fn translate(text: &str) -> Option<&'static str> {
         "Check for\nUpdates…" => "التحقق من\nالتحديثات…",
         "Connect to AI Apps" => "ربط مع الذكاء الاصطناعي",
         "Connect to\nAI Apps" => "ربط مع\nالذكاء الاصطناعي",
-        "Let Claude and other AI apps work in Jadwal (MCP)" => "اجعل Claude وغيره من تطبيقات الذكاء الاصطناعي تعمل في جدول (MCP)",
+        "Let Claude and other AI apps work in Jadwal (MCP)" => "اجعل Claude وغيره من تطبيقات الذكاء الاصطناعي تعمل في جدولي (MCP)",
         "Connect Jadwal to an AI app so it can build, fill and format your workbooks when you ask it to. Press Connect next to the app, then restart it." => {
-            "اربط جدول بتطبيق ذكاء اصطناعي، فينشئ مصنفاتك ويملؤها وينسّقها حين تطلب منه ذلك بكلامك. اضغط «ربط» بجانب التطبيق ثم أعد تشغيله."
+            "اربط جدولي بتطبيق ذكاء اصطناعي، فينشئ مصنفاتك ويملؤها وينسّقها حين تطلب منه ذلك بكلامك. اضغط «ربط» بجانب التطبيق ثم أعد تشغيله."
         }
         "The MCP server (jadwal-cli) isn't next to Jadwal. Download Jadwal again." => {
-            "لم يُعثر على خادم MCP ‏(jadwal-cli) بجانب جدول. نزّل جدول من جديد."
+            "لم يُعثر على خادم MCP ‏(jadwal-cli) بجانب جدولي. نزّل جدولي من جديد."
         }
         "Move Jadwal to the Applications folder and open it from there first, or the connection stops working once it closes." => {
-            "انقل جدول إلى مجلد التطبيقات (Applications) وافتحه من هناك أولًا، وإلا توقّف الربط بعد إغلاقه."
+            "انقل جدولي إلى مجلد التطبيقات (Applications) وافتحه من هناك أولًا، وإلا توقّف الربط بعد إغلاقه."
         }
         "No AI app we know of is installed here. Install one, such as Claude, then open this window again." => {
             "لم نجد على جهازك تطبيق ذكاء اصطناعي نعرفه. ثبّت أحدها، مثل Claude، ثم افتح هذه النافذة من جديد."
@@ -1262,7 +1262,7 @@ pub(super) fn translate(text: &str) -> Option<&'static str> {
         "Copy Settings" => "نسخ الإعداد",
         "Settings copied." => "نُسخ الإعداد.",
         "Check for Updates…" => "التحقق من التحديثات…",
-        "Look for a newer GridCraft release" => "البحث عن إصدار أحدث من جدول",
+        "Look for a newer GridCraft release" => "البحث عن إصدار أحدث من جدولي",
         "Insert an equation, or pick one from the gallery" => "إدراج معادلة، أو اختيار واحدة من المعرض",
         "New\nWindow" => "نافذة\nجديدة",
         "New Window" => "نافذة جديدة",
@@ -1303,7 +1303,7 @@ pub(super) fn translate(text: &str) -> Option<&'static str> {
         "For each" => "لكل",
         "Formula" => "الصيغة",
         "GridCraft is fully drivable by agents. Every menu item, button and gesture is a command:" => {
-            "يمكن للوكلاء التحكم في جدول بالكامل. كل عنصر قائمة وزر وإيماءة هو أمر:"
+            "يمكن للوكلاء التحكم في جدولي بالكامل. كل عنصر قائمة وزر وإيماءة هو أمر:"
         }
         "If cell" => "إذا كانت الخلية",
         "Keep Changes" => "الاحتفاظ بالتغييرات",
@@ -1386,7 +1386,7 @@ pub(super) fn translate(text: &str) -> Option<&'static str> {
         }
         "There are no shapes, pictures or charts on this sheet." => "لا توجد أشكال أو صور أو مخططات في هذه الورقة.",
         "This workbook also has a VBA project. GridCraft keeps it when you save but does not run it." => {
-            "يحتوي هذا المصنف أيضًا على مشروع VBA. يحتفظ به جدول عند الحفظ لكنه لا يشغّله."
+            "يحتوي هذا المصنف أيضًا على مشروع VBA. يحتفظ به جدولي عند الحفظ لكنه لا يشغّله."
         }
         "This workbook has no macros yet." => "لا يحتوي هذا المصنف على وحدات ماكرو بعد.",
         "Undo what the macro did before stopping" => "التراجع عما فعله الماكرو قبل التوقف",
@@ -1427,7 +1427,7 @@ pub(super) fn translate(text: &str) -> Option<&'static str> {
         "Sheet" => "ورقة",
         "Tools" => "أدوات",
         "Window" => "نافذة",
-        "جدول on GitHub" => "جدول على GitHub",
+        "جدولي on GitHub" => "جدولي على GitHub",
         "Name…" => "تعريف اسم…",
         _ => return None,
     })

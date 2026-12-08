@@ -1,10 +1,10 @@
 //! Shared by `apps/gridcraft/build.rs` and `apps/gridcraft-cli/build.rs`: the Windows file details
-//! (Explorer > Properties > Details) for جدول's executables. They name جدول and its maker, credit
+//! (Explorer > Properties > Details) for جدولي's executables. They name جدولي and its maker, credit
 //! GridCraft, and carry the release version (`JADWAL_VERSION`, set by the release workflow), not
 //! the GridCraft crate version.
 
 /// Product name shown in the Details tab, the taskbar and Task Manager.
-pub const PRODUCT_NAME: &str = "جدول (Jadwal)";
+pub const PRODUCT_NAME: &str = "جدولي (Jadwal)";
 pub const COMPANY_NAME: &str = "Nasser Alqahtani";
 pub const COPYRIGHT: &str = "Copyright (c) Nasser Alqahtani. Based on GridCraft, copyright (c) the GridCraft authors. MIT OR Apache-2.0.";
 

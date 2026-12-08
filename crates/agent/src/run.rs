@@ -1,7 +1,7 @@
 //! One agent turn: ask the model, run the tools it calls (asking the person first where needed),
 //! send the results back, and repeat until it answers.
 //!
-//! The tools come from the app ([`Tools`]): in جدول they are its own commands, run in the open
+//! The tools come from the app ([`Tools`]): in جدولي they are its own commands, run in the open
 //! window, so the person watches every change as it happens.
 
 use std::collections::HashSet;

@@ -1,4 +1,4 @@
-# Builds the Microsoft Store package (MSIX) of جدول from the files of the Windows download.
+# Builds the Microsoft Store package (MSIX) of جدولي from the files of the Windows download.
 #
 #   pwsh packaging/windows/msix/make-msix.ps1 -Version 1.24.0 -Files app-files -Out store
 #

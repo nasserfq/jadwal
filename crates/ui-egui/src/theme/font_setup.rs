@@ -655,7 +655,7 @@ pub const ARABIC_UI_FAMILY: &str = "Noto Sans Arabic";
 /// beside the Latin face (the same scale كلمة and عرض use).
 pub const ARABIC_UI_SCALE: f32 = 1.15;
 
-/// جدول's interface is Arabic: its text draws in the craft-fonts Noto Sans Arabic face, scaled to
+/// جدولي's interface is Arabic: its text draws in the craft-fonts Noto Sans Arabic face, scaled to
 /// match the Latin face, rather than in whichever thin system or cell face happens to carry
 /// Arabic. The face goes right after the interface face in the interface families (the Latin
 /// face keeps Latin, which Noto Sans Arabic lacks), so it wins over every other Arabic fallback.

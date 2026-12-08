@@ -1,5 +1,5 @@
 //! Windows only: embed version info (VERSIONINFO) into the command-line tool (shipped as
-//! `jadwal-cli.exe`), so Explorer's Details tab names جدول and its version, as it does for the
+//! `jadwal-cli.exe`), so Explorer's Details tab names جدولي and its version, as it does for the
 //! app (`apps/gridcraft/build.rs`).
 //!
 //! On every other target this does nothing. A missing resource compiler is a warning, unless
@@ -20,7 +20,7 @@ fn main() {
     let number = windows_version::version_number(&version);
     let mut res = winresource::WindowsResource::new();
     res.set("ProductName", windows_version::PRODUCT_NAME)
-        .set("FileDescription", "جدول command-line tool and MCP server")
+        .set("FileDescription", "جدولي command-line tool and MCP server")
         .set("CompanyName", windows_version::COMPANY_NAME)
         .set("LegalCopyright", windows_version::COPYRIGHT)
         .set("OriginalFilename", "jadwal-cli.exe")
