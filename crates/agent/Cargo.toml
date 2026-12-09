@@ -1,6 +1,6 @@
 [package]
 name = "gridcraft-agent"
-description = "وكيل, the AI agent inside جدول: Claude, Gemini, OpenRouter and free models, streaming, and the agent loop (no interface code)"
+description = "وكيل, the AI agent inside جدولي: Claude, Gemini, OpenRouter and free models, streaming, and the agent loop (no interface code)"
 version.workspace = true
 edition.workspace = true
 license.workspace = true

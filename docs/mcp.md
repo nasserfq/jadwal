@@ -11,7 +11,7 @@ Two backends:
 | Headless (default) | `gridcraft-cli mcp [--in book.xlsx \| --sample budget]` | An in-process engine session — no window. |
 | Remote | `gridcraft-cli mcp --connect 7979` | A running app started with `gridcraft --control 7979` (TCP JSON lines on `127.0.0.1`, authenticated with the app's token: it is read from the app's token file or `GRIDCRAFT_CONTROL_TOKEN`, see [`control-protocol.md`](control-protocol.md)). |
 
-## Connecting AI apps with one click (جدول)
+## Connecting AI apps with one click (جدولي)
 
 Automate ▸ Connect to AI Apps lists the AI apps installed on this computer and adds `jadwal-cli mcp`
 (from the app's own folder) to their settings with one button each, or takes it out again: Claude,
@@ -24,7 +24,7 @@ without the window, `"disconnect": true` undoes it).
 
 macOS releases also carry `jadwal-claude-extension-macos.mcpb` (`packaging/mcpb/make-mcpb.sh`): a
 Claude desktop extension that runs the server inside `/Applications/جدول.app`, so opening it
-installs جدول into Claude through Claude's own window and it updates with the app.
+installs جدولي into Claude through Claude's own window and it updates with the app.
 
 ## Claude Code
 

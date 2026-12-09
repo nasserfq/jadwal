@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- The Microsoft Store package of جدول (packaging/windows/msix/make-msix.ps1 fills @VERSION@).
+<!-- The Microsoft Store package of جدولي (packaging/windows/msix/make-msix.ps1 fills @VERSION@).
      Identity comes from Partner Center (Product management › Product identity); the Store signs it.
      One application only: the Store refuses a second, hidden one (such as a command-line alias) as
      a "headless app". jadwal-cli.exe still ships in the package for MCP users who call it by path. -->
@@ -11,13 +11,13 @@
   IgnorableNamespaces="uap uap3 rescap">
 
   <Identity
-    Name="NasserAlqahtani.2255423B0420"
+    Name="NasserAlqahtani.555416BC440C3"
     Publisher="CN=AF2BB125-FF7A-4337-932D-42917A905572"
     Version="@VERSION@"
     ProcessorArchitecture="x64" />
 
   <Properties>
-    <DisplayName>جدول بيانات</DisplayName>
+    <DisplayName>جدولي</DisplayName>
     <PublisherDisplayName>Nasser Alqahtani</PublisherDisplayName>
     <Logo>Assets\StoreLogo.png</Logo>
     <Description>جدول بيانات عربي</Description>
@@ -35,7 +35,7 @@
   <Applications>
     <Application Id="Jadwal" Executable="Jadwal.exe" EntryPoint="Windows.FullTrustApplication">
       <uap:VisualElements
-        DisplayName="جدول بيانات"
+        DisplayName="جدولي"
         Description="جدول بيانات عربي"
         BackgroundColor="transparent"
         Square150x150Logo="Assets\Square150x150Logo.png"
@@ -45,7 +45,7 @@
       <Extensions>
         <uap3:Extension Category="windows.fileTypeAssociation">
           <uap3:FileTypeAssociation Name="jadwal.workbook">
-            <uap:DisplayName>مصنف جدول</uap:DisplayName>
+            <uap:DisplayName>مصنف جدولي</uap:DisplayName>
             <uap:Logo>Assets\Square44x44Logo.png</uap:Logo>
             <uap:SupportedFileTypes>
               <uap:FileType>.xlsx</uap:FileType>

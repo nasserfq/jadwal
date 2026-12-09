@@ -23,6 +23,10 @@ pub struct App {
     /// Who makes it, shown as "by <developer>" in the update prompt. [`DEVELOPER`] unless the app
     /// says otherwise.
     pub developer: &'static str,
+    /// The macOS bundle's file name without `.app`, when it differs from [`App::name`]: an app
+    /// renamed after release keeps its old bundle name, because copies already installed look for
+    /// that name inside the new disk image when they update. `None`: the bundle is `<name>.app`.
+    pub mac_bundle: Option<&'static str>,
 }
 
 /// The developer of every app in the storytold organisation.
@@ -31,12 +35,17 @@ pub const DEVELOPER: &str = "ArtCraft";
 impl App {
     /// An app with no former names and no icon.
     pub const fn new(id: &'static str, name: &'static str, tagline: &'static str, repo: &'static str) -> Self {
-        Self { id, name, tagline, repo, former_ids: &[], former_names: &[], icon_png: None, accent: None, developer: DEVELOPER }
+        Self { id, name, tagline, repo, former_ids: &[], former_names: &[], icon_png: None, accent: None, developer: DEVELOPER, mac_bundle: None }
     }
 
     /// `ai.storyteller.<id>`: macOS bundle id, Flatpak id and Linux desktop-file id.
     pub fn bundle_id(&self) -> String {
         format!("ai.storyteller.{}", self.id)
+    }
+
+    /// The macOS bundle's file name: `<name>.app`, or [`App::mac_bundle`]`.app` when set.
+    pub fn mac_bundle_file(&self) -> String {
+        format!("{}.app", self.mac_bundle.unwrap_or(self.name))
     }
 
     pub fn releases_url(&self) -> String {
@@ -71,6 +80,14 @@ impl App {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn a_renamed_mac_bundle_keeps_its_file_name() {
+        let app = App::new("jadwal", "جدولي", "Arabic spreadsheet", "nasserfq/jadwal");
+        assert_eq!(app.mac_bundle_file(), "جدولي.app");
+        let renamed = App { mac_bundle: Some("جدول"), ..app };
+        assert_eq!(renamed.mac_bundle_file(), "جدول.app");
+    }
 
     #[test]
     fn former_names_follow_the_current_one() {

@@ -1,4 +1,4 @@
-# جدول in the Microsoft Store
+# جدولي in the Microsoft Store
 
 `make-msix.ps1` turns the files of the Windows download into
 `jadwal-<version>-windows-x64-store.msix`. The release workflow builds it on every push to
@@ -6,8 +6,14 @@
 visible when signed in to GitHub); it is not attached to the GitHub release, so the website
 downloads stay as they are.
 
+To build only the Store package, without publishing a release that installed copies would offer as
+an update: Actions › Release › Run workflow, tick **Store package only**. That run builds Windows
+alone and keeps the microsoft-store artifact.
+
 The package identity in `AppxManifest.xml.in` is the one Partner Center reserved for
-جدول بيانات (Product management › Product identity). The Store signs the package when it is
+جدولي (Product management › Product identity): `NasserAlqahtani.555416BC440C3`, package family
+`NasserAlqahtani.555416BC440C3_ym9p9sjh488ty`. The package's display name must be a name reserved for
+that product: جدولي (جدول alone was taken), which is also the name the app uses everywhere. The Store signs the package when it is
 uploaded.
 
 ## What changes in a Store copy
@@ -35,11 +41,11 @@ Copy-Item jadwal-*-store.msix test.msix
 Add-AppxPackage test.msix
 ```
 
-Then check: open an .xlsx from Explorer, edit, save, print. Remove it with `Get-AppxPackage *2255423B0420* | Remove-AppxPackage`.
+Then check: open an .xlsx from Explorer, edit, save, print. Remove it with `Get-AppxPackage *555416BC440C3* | Remove-AppxPackage`.
 
 ## Uploading
 
-Partner Center › جدول بيانات › Start submission (or Update) › Packages: upload the unsigned
+Partner Center › جدولي › Start submission (or Update) › Packages: upload the unsigned
 `.msix` from the workflow artifact. Each new upload needs a higher version, which the workflow's run
 number gives. `runFullTrust` gives a warning on upload: explain it under Submission options ›
 Restricted capabilities ("a desktop spreadsheet app that opens and saves the user's files").

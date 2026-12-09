@@ -22,7 +22,7 @@ fn main() {
     let mut res = winresource::WindowsResource::new();
     res.set_icon("../../assets/app-icon/gridcraft.ico")
         .set("ProductName", windows_version::PRODUCT_NAME)
-        .set("FileDescription", "جدول: Arabic spreadsheet")
+        .set("FileDescription", "جدولي: Arabic spreadsheet")
         .set("CompanyName", windows_version::COMPANY_NAME)
         .set("LegalCopyright", windows_version::COPYRIGHT)
         .set("OriginalFilename", "Jadwal.exe")

@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/app-icon/hicolor/128x128/apps/ai.storyteller.gridcraft.png" width="128" height="128" alt="جدول">
+  <img src="assets/app-icon/hicolor/128x128/apps/ai.storyteller.gridcraft.png" width="128" height="128" alt="جدولي">
 </p>
 
-<h1 align="center">جدول</h1>
+<h1 align="center">جدولي</h1>
 
 <p align="center">
   <b>برنامج جداول بيانات عربي، مجاني ومفتوح المصدر</b><br>
@@ -18,9 +18,9 @@
 
 <div dir="rtl">
 
-## عن جدول
+## عن جدولي
 
-جدول برنامج جداول بيانات مصمم للعربية أولًا: الواجهة عربية ومن اليمين إلى اليسار، والأوراق الجديدة تبدأ من اليمين إلى اليسار، فيكون العمود A على اليمين.
+جدولي برنامج جداول بيانات مصمم للعربية أولًا: الواجهة عربية ومن اليمين إلى اليسار، والأوراق الجديدة تبدأ من اليمين إلى اليسار، فيكون العمود A على اليمين.
 
 - **واجهة عربية بالكامل** من اليمين إلى اليسار، مع خيار الإنجليزية ولغات أخرى.
 - **أوراق من اليمين إلى اليسار** افتراضيًا.
@@ -30,31 +30,33 @@
 
 | النظام | الملف | الخطوات |
 |---|---|---|
-| macOS ‏(Apple Silicon وIntel، الإصدار 11 فأحدث) | `jadwal-…-macos-universal.dmg` | افتح الملف واسحب جدول إلى «التطبيقات». موقّع وموثَّق من Apple. |
+| macOS ‏(Apple Silicon وIntel، الإصدار 11 فأحدث) | `jadwal-…-macos-universal.dmg` | افتح الملف واسحب جدولي إلى «التطبيقات». موقّع وموثَّق من Apple. |
 | Windows | `jadwal-…-windows-x64-portable.zip` | فك الضغط وشغّل `Jadwal.exe`. |
 | Linux | `jadwal-…-linux-x86_64.tar.gz` | فك الضغط وشغّل `jadwal`. |
 
-التحديث تلقائي: عند صدور إصدار جديد يعرض جدول «تحديث وإعادة تشغيل»، وتبقى إعداداتك وملفاتك كما هي.
+التحديث تلقائي: عند صدور إصدار جديد يعرض جدولي «تحديث وإعادة تشغيل»، وتبقى إعداداتك وملفاتك كما هي.
 
-## التحكم بجدول من الذكاء الاصطناعي (MCP)
+## التحكم بجدولي من الذكاء الاصطناعي (MCP)
 
-جدول جاهز للذكاء الاصطناعي: يأتي مع خادم [MCP](https://modelcontextprotocol.io)، وهو معيار مفتوح تستخدمه تطبيقات الذكاء الاصطناعي لتشغيل البرامج. بعد ربطه تطلب بكلامك، مثلًا «اعمل جدولًا بمصروفات الشهر، واجمع كل عمود، وأضف مخططًا، واحفظه Excel»، فينفّذه الذكاء الاصطناعي في جدول خطوة بخطوة: إدخال القيم والصيغ والتنسيق والفرز والمخططات وقراءة الخلايا والحفظ بصيغة Excel أو CSV أو PDF.
+جدولي جاهز للذكاء الاصطناعي: يأتي مع خادم [MCP](https://modelcontextprotocol.io)، وهو معيار مفتوح تستخدمه تطبيقات الذكاء الاصطناعي لتشغيل البرامج. بعد ربطه تطلب بكلامك، مثلًا «اعمل جدولًا بمصروفات الشهر، واجمع كل عمود، وأضف مخططًا، واحفظه Excel»، فينفّذه الذكاء الاصطناعي في جدولي خطوة بخطوة: إدخال القيم والصيغ والتنسيق والفرز والمخططات وقراءة الخلايا والحفظ بصيغة Excel أو CSV أو PDF.
 
 يعمل مع أي تطبيق يدعم MCP، مثل Claude ‏(التطبيق وClaude Code)، وCodex من OpenAI، وCursor، وVS Code مع Copilot، وGemini CLI، وLM Studio ‏(نماذج تعمل على جهازك دون إنترنت). الخادم مجاني ويعمل على جهازك، أما الذكاء الاصطناعي فمن التطبيق الذي تختاره وبحسب اشتراكك فيه.
 
-**الطريقة الأسهل، بنقرة:** في جدول افتح تبويب «أتمتة» ← «ربط مع الذكاء الاصطناعي». تظهر تطبيقات الذكاء الاصطناعي المثبتة على جهازك، مثل Claude وClaude Code وCodex وCursor وVS Code وWindsurf وGemini CLI وLM Studio، فاضغط «ربط» بجانب التطبيق ثم أعد تشغيله. ولأي تطبيق آخر يدعم MCP اضغط «نسخ الإعداد» والصقه في إعداداته.
+**الطريقة الأسهل، بنقرة:** في جدولي افتح تبويب «أتمتة» ← «ربط مع الذكاء الاصطناعي». تظهر تطبيقات الذكاء الاصطناعي المثبتة على جهازك، مثل Claude وClaude Code وCodex وCursor وVS Code وWindsurf وGemini CLI وLM Studio، فاضغط «ربط» بجانب التطبيق ثم أعد تشغيله. ولأي تطبيق آخر يدعم MCP اضغط «نسخ الإعداد» والصقه في إعداداته.
 
-على Mac يمكنك أيضًا تنزيل ملف `jadwal-claude-extension-macos.mcpb` من [صفحة الإصدارات](https://github.com/nasserfq/jadwal/releases/latest) وفتحه، فيعرض تطبيق Claude نافذة «تثبيت» ويضيف جدول بنقرة.
+على Mac يمكنك أيضًا تنزيل ملف `jadwal-claude-extension-macos.mcpb` من [صفحة الإصدارات](https://github.com/nasserfq/jadwal/releases/latest) وفتحه، فيعرض تطبيق Claude نافذة «تثبيت» ويضيف جدولي بنقرة.
 
 **الإعداد اليدوي (إن أردت):**
 
-**1. مكان الخادم:** يُثبَّت مع جدول ويُحدَّث معه.
+**1. مكان الخادم:** يُثبَّت مع جدولي ويُحدَّث معه.
 
 | النظام | المسار |
 |---|---|
 | macOS | `/Applications/جدول.app/Contents/MacOS/jadwal-cli` |
-| Windows | `jadwal-cli.exe` في مجلد جدول، بجانب `Jadwal.exe` |
-| Linux | `jadwal-cli` في مجلد جدول، بجانب `jadwal` |
+| Windows | `jadwal-cli.exe` في مجلد جدولي، بجانب `Jadwal.exe` |
+| Linux | `jadwal-cli` في مجلد جدولي، بجانب `jadwal` |
+
+على Mac يظهر التطبيق باسم جدولي، ويبقى اسم ملفه `جدول.app` (اسمه الأول) لكي تستمر النسخ المثبتة في تحديث نفسها.
 
 **2. أضفه إلى تطبيق الذكاء الاصطناعي:**
 
@@ -82,7 +84,7 @@
 
 بهذا يعمل الذكاء الاصطناعي على الملفات في الخلفية دون نافذة، ثم يحفظها حيث تطلب.
 
-**التحكم بنافذة جدول المفتوحة (اختياري):** لتشاهد الذكاء الاصطناعي يعمل في النافذة نفسها، شغّل جدول مع منفذ تحكم، واجعل `args` هي <code dir="ltr">["mcp", "--connect", "7981"]</code>:
+**التحكم بنافذة جدولي المفتوحة (اختياري):** لتشاهد الذكاء الاصطناعي يعمل في النافذة نفسها، شغّل جدولي مع منفذ تحكم، واجعل `args` هي <code dir="ltr">["mcp", "--connect", "7981"]</code>:
 
 <div dir="ltr">
 
@@ -94,19 +96,19 @@ Jadwal.exe --control 7981                                   # Windows
 
 </div>
 
-منفذ التحكم محلي فقط ومحمي بمفتاح سري يكتبه جدول في مجلد إعداداتك، فلا يصل إليه أحد من الشبكة.
+منفذ التحكم محلي فقط ومحمي بمفتاح سري يكتبه جدولي في مجلد إعداداتك، فلا يصل إليه أحد من الشبكة.
 
 ## ما أضافه ناصر القحطاني إلى GridCraft
 
 - ترجمة الواجهة كاملة إلى العربية، والعربية لغة افتراضية.
 - الواجهة من اليمين إلى اليسار في كل النوافذ والقوائم ومربعات الحوار.
 - الأوراق الجديدة من اليمين إلى اليسار افتراضيًا.
-- خادم MCP ضمن التنزيلات لتتحكم تطبيقات الذكاء الاصطناعي بجدول، ونافذة «ربط مع الذكاء الاصطناعي» تربطه بتطبيقات الذكاء الاصطناعي بنقرة، وإضافة Claude ‏(`.mcpb`).
-- الاسم والشعار ونافذة التثبيت العربية، وتطبيق Mac موقّع وموثَّق لأجهزة Apple Silicon وIntel، وتنزيلات Windows وLinux، والتحديث التلقائي من إصدارات جدول.
+- خادم MCP ضمن التنزيلات لتتحكم تطبيقات الذكاء الاصطناعي بجدولي، ونافذة «ربط مع الذكاء الاصطناعي» تربطه بتطبيقات الذكاء الاصطناعي بنقرة، وإضافة Claude ‏(`.mcpb`).
+- الاسم والشعار ونافذة التثبيت العربية، وتطبيق Mac موقّع وموثَّق لأجهزة Apple Silicon وIntel، وتنزيلات Windows وLinux، والتحديث التلقائي من إصدارات جدولي.
 
 ## شكر
 
-جدول مبني على [GridCraft](https://github.com/storytold/gridcraft)، مع الشكر لفريق ArtCraft على عملهم الأصلي. جدول مشروع مستقل، وليس من إنتاج فريق ArtCraft ولا برعايته.
+جدولي مبني على [GridCraft](https://github.com/storytold/gridcraft)، مع الشكر لفريق ArtCraft على عملهم الأصلي. جدولي مشروع مستقل، وليس من إنتاج فريق ArtCraft ولا برعايته.
 
 </div>
 
@@ -114,14 +116,14 @@ Jadwal.exe --control 7981                                   # Windows
 
 ## About
 
-Jadwal (جدول) is an Arabic-first spreadsheet by Nasser Alqahtani: an Arabic, right-to-left
+Jadwal (جدولي) is an Arabic-first spreadsheet by Nasser Alqahtani: an Arabic, right-to-left
 interface (English and other languages available), right-to-left sheets by default, and Excel
 `.xlsx` and CSV files with formulas, charts, tables and conditional formatting.
 
 Nasser's additions to GridCraft: the Arabic interface translation as the default, the right-to-left
 interface in every window, menu and dialog, right-to-left new sheets, the name, logo and Arabic
 installer window, the signed universal Mac app and Windows and Linux downloads, and updates from
-جدول's own releases.
+جدولي's own releases.
 
 It is based on [GridCraft](https://github.com/storytold/gridcraft) by the ArtCraft team. Jadwal is
 an independent project, not made, sponsored or endorsed by the ArtCraft team.

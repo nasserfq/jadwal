@@ -145,7 +145,7 @@ pub mod macos {
 
     /// Where a `.app` might be: the system and the user's Applications folders.
     pub fn candidates(app: &App) -> Vec<PathBuf> {
-        let bundle = format!("{}.app", app.name);
+        let bundle = app.mac_bundle_file();
         let mut out = vec![Path::new("/Applications").join(&bundle)];
         if let Some(home) = crate::folders::home_dir() {
             out.push(home.join("Applications").join(&bundle));

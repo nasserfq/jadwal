@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Build, sign and (optionally) notarize the macOS release artifacts:
 #
-#   $DIST/gridcraft-<version>-macos-<arch>.dmg          جدول.app on a drag-to-Applications DMG
+#   $DIST/gridcraft-<version>-macos-<arch>.dmg          جدولي (جدول.app) on a drag-to-Applications DMG
 #
 # The command line (and its MCP server for AI apps) ships inside the app, as
 # جدول.app/Contents/MacOS/jadwal-cli, so it installs and updates with it.
@@ -112,7 +112,7 @@ notarize() {
   fi
 }
 
-# ---- جدول.app ----------------------------------------------------------------------------
+# ---- جدولي (جدول.app) ------------------------------------------------------------------------
 echo "==> assembling $APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 # Executable and icon carry the display name (CFBundleExecutable / CFBundleIconFile).
@@ -128,6 +128,17 @@ sed -e "s/@VERSION@/$VERSION/g" -e "s/@SHORT_VERSION@/$SHORT_VERSION/g" \
   -e "s/@BUILD_SHA@/${GRIDCRAFT_BUILD_SHA:-unknown}/g" \
   "$HERE/Info.plist.in" >"$APP/Contents/Info.plist"
 plutil -lint "$APP/Contents/Info.plist"
+# The app is called جدولي, but its bundle keeps the file name جدول.app that it was first released
+# under: installed copies look for that name in the disk image when they update themselves
+# (UPDATE_APP in crates/ui-egui/src/lib.rs). Finder, the Dock, Launchpad and Spotlight show the
+# localized display name instead. They use it only while the file name matches CFBundleDisplayName
+# in Info.plist (جدول), so that one stays the old name. English and Arabic cover every language:
+# macOS falls back to the development region (en) for the others.
+for lang in ar en; do
+  mkdir -p "$APP/Contents/Resources/$lang.lproj"
+  printf '"CFBundleDisplayName" = "جدولي";\n"CFBundleName" = "جدولي";\n' >"$APP/Contents/Resources/$lang.lproj/InfoPlist.strings"
+  plutil -lint "$APP/Contents/Resources/$lang.lproj/InfoPlist.strings"
+done
 printf 'APPL????' >"$APP/Contents/PkgInfo"
 
 # Sign inside-out: nested code first, then the bundle itself (no --deep on the final signature).
@@ -182,7 +193,7 @@ hdiutil_retry() {
 # (Finder location -1,-1), so the signed app failed `codesign --verify --deep --strict` inside the
 # mounted DMG and after copying it out (#525). The volume name has no version: .DS_Store finds the
 # background through an alias that includes it.
-hdiutil_retry create -srcfolder "$STAGE" -volname "جدول" -fs HFS+ -format UDZO \
+hdiutil_retry create -srcfolder "$STAGE" -volname "جدولي" -fs HFS+ -format UDZO \
   -imagekey zlib-level=9 -ov "$DMG"
 sign "$DMG"
 codesign --verify --strict --verbose=2 "$DMG"

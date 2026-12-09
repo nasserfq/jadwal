@@ -1,6 +1,6 @@
 //! macOS: the native menu bar (File, Edit, View, Insert, Format, Tools, Data, Window, Help), as
 //! a desktop spreadsheet has on the Mac. Items run the same commands as the ribbon. Labels are in
-//! the interface language (Arabic by default), and the app menu names the app جدول.
+//! the interface language (Arabic by default), and the app menu names the app جدولي.
 
 use std::str::FromStr;
 use std::sync::mpsc::{Receiver, channel};
@@ -186,7 +186,7 @@ fn tree() -> Vec<(&'static str, Vec<Entry>)> {
                 ("Check for Updates…", "app.checkForUpdates", None),
                 ("Agent Control (MCP)…", "dialog:agents", None),
                 ("Contributors…", "dialog:about:Contributors", None),
-                ("جدول on GitHub", "url:https://github.com/nasserfq/jadwal", None),
+                ("جدولي on GitHub", "url:https://github.com/nasserfq/jadwal", None),
             ],
         ),
     ]
@@ -447,9 +447,9 @@ mod tests {
         for label in ["System", "Light", "Dark", "Services", "Hide Others", "Show All"] {
             assert_ne!(super::tr(ar, label), label, "{label}");
         }
-        assert_eq!(super::app_item(ar, "About {app}"), "حول جدول");
-        assert_eq!(super::app_item(ar, "Quit {app}"), "إنهاء جدول");
-        assert_eq!(super::app_item(super::Language::En, "Quit {app}"), "Quit جدول");
+        assert_eq!(super::app_item(ar, "About {app}"), "حول جدولي");
+        assert_eq!(super::app_item(ar, "Quit {app}"), "إنهاء جدولي");
+        assert_eq!(super::app_item(super::Language::En, "Quit {app}"), "Quit جدولي");
         assert_eq!(super::tr(ar, "Sort…"), "فرز…");
     }
 

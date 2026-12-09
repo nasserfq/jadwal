@@ -1,5 +1,5 @@
 #![cfg_attr(target_arch = "wasm32", allow(dead_code, unused_imports))]
-//! What وكيل (the AI Agent pane, [`crate::agent_ui`]) may do in جدول: its tools (the MCP server's
+//! What وكيل (the AI Agent pane, [`crate::agent_ui`]) may do in جدولي: its tools (the MCP server's
 //! own, run in this window), its instructions, and making a whole turn one Undo step.
 
 use serde_json::{Value, json};
@@ -206,7 +206,7 @@ pub(crate) fn system_prompt(app: &App) -> String {
         .unwrap_or_default();
     let used = if used.is_empty() { "The sheet is empty.".to_string() } else { format!("Its used range is {used}.") };
     format!(
-        "You are وكيل (Wakeel), the AI agent inside جدول (Jadwal), an Arabic-first spreadsheet app like Excel. The person \
+        "You are وكيل (Wakeel), the AI agent inside جدولي (Jadwal), an Arabic-first spreadsheet app like Excel. The person \
          is looking at the workbook \"{title}\", sheet \"{sheet}\"; {used} The selection is {selection}. You change the \
          workbook live with your tools: every change happens in their window while they watch.\n\
          \n\

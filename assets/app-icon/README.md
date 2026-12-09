@@ -1,9 +1,9 @@
-# جدول app icon
+# جدولي app icon
 
-The word جدول (outlined Noto Kufi Arabic Black, SIL Open Font License 1.1) over a small table on
+The word جدولي (outlined Noto Kufi Arabic Black, SIL Open Font License 1.1) over a small table on
 a paper page, on a green tile (the GridCraft green of the ArtCraft apps). The table's
 header row is green and one cell is gold.
-Made for جدول by Nasser Alqahtani with Claude; it replaces GridCraft's placeholder ledger icon.
+Made for جدولي by Nasser Alqahtani with Claude; it replaces GridCraft's placeholder ledger icon.
 
 ## Palette
 

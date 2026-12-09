@@ -1,4 +1,4 @@
-//! The AI agent inside جدول (وكيل): talks to Claude, Gemini, OpenRouter and any OpenAI-compatible
+//! The AI agent inside جدولي (وكيل): talks to Claude, Gemini, OpenRouter and any OpenAI-compatible
 //! service (Groq, Ollama on this computer, free models), streams the reply, and runs the tools the
 //! model calls through [`run::Tools`], which the app supplies. Settings and keys live in the app's
 //! settings folder (keys in the macOS Keychain). No interface code, so it is tested headlessly.
